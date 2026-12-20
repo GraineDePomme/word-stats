@@ -73,7 +73,6 @@ class TextStats:
 
     def add_all(self, other: "TextStats"):
         """Adds everything other counted to these statistics. other doesn't change."""
-        # TODO: Step 3. Add other's counts to these ones, word by word.
         self.current_line_count += other.current_line_count
         self.current_word_count += other.current_word_count
         self.current_character_count += other.current_character_count

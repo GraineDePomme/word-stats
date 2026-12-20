@@ -15,8 +15,6 @@ def run(args: list[str]) -> int:
     Returns the exit status: 0 when all went well, 1 when a file couldn't be read, 2 when the
     arguments were wrong.
     """
-    # TODO: Step 6. Parse the arguments, read each file and print its report with format_report,
-    #  then the total when two or more files were read. README.md, step 6, has the details.
     if not args:
         print("No arguments", file=sys.stderr)
         return 2
